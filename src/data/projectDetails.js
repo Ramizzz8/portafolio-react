@@ -290,7 +290,7 @@ export const projectDetails = {
         'Cuenta de ejemplo de un clic con un año de movimientos inventados pero creíbles',
       ],
       tecnico: [
-        'Dinero en céntimos enteros y lógica financiera en clases pequeñas probadas con Pest (más de 160 tests)',
+        'Dinero en céntimos enteros y lógica financiera en clases pequeñas probadas con Pest (más de 190 tests)',
         'Lector de importes y fechas de banco («1.234,56-», «(45,00)», números de serie de Excel) y huella por movimiento para no duplicar',
         'Datos públicos del INE, el BCE y los precios descargados una vez al día; si una fuente falla se conserva lo guardado con su fecha',
         'Gráficas con Apache ECharts importado por piezas y tema propio; paleta categórica validada para daltonismo sobre fondo oscuro',
@@ -314,7 +314,7 @@ export const projectDetails = {
         'One-click sample account with a year of invented but believable transactions',
       ],
       tecnico: [
-        'Money stored as integer cents and financial logic in small classes tested with Pest (over 160 tests)',
+        'Money stored as integer cents and financial logic in small classes tested with Pest (over 190 tests)',
         'Parser for bank amounts and dates («1.234,56-», «(45,00)», Excel serial numbers) and a fingerprint per transaction to avoid duplicates',
         'Public data from the INE, the ECB and market prices downloaded once a day; if a source fails, the stored data is kept with its date',
         'Charts with Apache ECharts imported piece by piece and a custom theme; categorical palette checked for colour blindness on a dark background',
