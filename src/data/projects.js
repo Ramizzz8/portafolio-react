@@ -90,6 +90,23 @@ export const featuredProjects = [
     color: '#7d0c14',
   },
   {
+    id: 14,
+    title: 'Countit',
+    tagline: {
+      es: 'Tu dinero, por fin legible',
+      en: 'Your money, finally readable',
+    },
+    description: {
+      es: 'Finanzas personales sin conectar el banco: subes el extracto en CSV o Excel y Countit lo categoriza solo, cuadra los saldos con los del banco y te enseña a dónde va tu dinero en un panel financiero. Calcula tu inflación real con el IPC del INE y valora tus inversiones con precios de mercado y el cambio del BCE. La portada muestra el año de ejemplo como una ciudad en 3D.',
+      en: 'Personal finance without connecting your bank: you upload your statement as CSV or Excel and Countit categorises it, matches the balances with the bank’s and shows where your money goes on a financial dashboard. It works out your real inflation with Spain’s official CPI and values your investments with market prices and ECB exchange rates. The home page shows the sample year as a 3D city.',
+    },
+    technologies: ['Laravel', 'PHP', 'React', 'TypeScript', 'ECharts', 'Three.js', 'Docker'],
+    image: 'images/proyectos/countit.webp',
+    github: 'https://github.com/Ramizzz8/countit',
+    live: 'https://countit.andresrami.com',
+    color: '#4a8ad6',
+  },
+  {
     id: 3,
     title: 'INMOIT',
     tagline: {

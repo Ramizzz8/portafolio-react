@@ -269,6 +269,61 @@ export const projectDetails = {
     },
   },
 
+  14: {
+    video: 'videos/countit.mp4',
+    previa: 'videos/countit-previa.mp4',
+    poster: 'images/proyectos/countit.webp',
+    galeria: ['images/proyectos/countit-resumen.webp', 'images/proyectos/countit-gastos.webp', 'images/proyectos/countit-inversiones.webp'],
+    es: {
+      resumen: [
+        'Countit ayuda a entender a dónde va el dinero sin dar acceso a tu banco: descargas el extracto de la web de tu banco en CSV o Excel, lo subes y Countit reconoce las columnas, categoriza cada movimiento y cuadra el saldo con el del banco.',
+        'Sobre esos movimientos monta un panel financiero oscuro: el flujo del dinero de la nómina a cada categoría, el patrimonio neto día a día, el gasto de cada día del año y tus inversiones con velas japonesas. Además calcula tu inflación real: el IPC oficial de cada grupo ponderado por lo que tú gastas en él.',
+      ],
+      funciones: [
+        'Importación de extractos de cualquier banco español en CSV o Excel, con vista previa y columnas que se recuerdan por banco',
+        'Sin duplicados al subir dos veces el mismo periodo, y aviso cuando entre dos extractos faltan movimientos',
+        'Categorización automática con más de cien reglas de comercios españoles que aprende de tus correcciones, sin IA',
+        'Panel con flujo del dinero (Sankey), patrimonio con zoom, treemap de categorías, calendario de gasto y barras por mes',
+        'Tu inflación real frente al IPC general con los índices del INE (ECOICOP v2)',
+        'Inversiones valoradas con precios diarios y el cambio de referencia del BCE, con velas japonesas',
+        'Portada con el año de ejemplo como una ciudad en 3D: la altura de cada columna es lo gastado y la franja verde lo ahorrado',
+        'Cuenta de ejemplo de un clic con un año de movimientos inventados pero creíbles',
+      ],
+      tecnico: [
+        'Dinero en céntimos enteros y lógica financiera en clases pequeñas probadas con Pest (más de 160 tests)',
+        'Lector de importes y fechas de banco («1.234,56-», «(45,00)», números de serie de Excel) y huella por movimiento para no duplicar',
+        'Datos públicos del INE, el BCE y los precios descargados una vez al día; si una fuente falla se conserva lo guardado con su fecha',
+        'Gráficas con Apache ECharts importado por piezas y tema propio; paleta categórica validada para daltonismo sobre fondo oscuro',
+        'Escena 3D con Three.js cargada aparte, con versión plana en móvil o sin WebGL',
+        'Desplegado con Docker (FrankenPHP) y SQLite detrás de Caddy en mi servidor, con registro real y correo con Resend',
+      ],
+    },
+    en: {
+      resumen: [
+        'Countit helps you understand where your money goes without giving anyone access to your bank: you download the statement from your bank’s website as CSV or Excel, upload it, and Countit recognises the columns, categorises every transaction and matches the balance with the bank’s.',
+        'On top of those transactions it builds a dark financial dashboard: money flowing from your salary to each category, net worth day by day, the spending of every day of the year and your investments as candlesticks. It also works out your real inflation: the official CPI of each group weighted by what you spend on it.',
+      ],
+      funciones: [
+        'Statement import from any Spanish bank in CSV or Excel, with a preview and column mappings remembered per bank',
+        'No duplicates when you upload the same period twice, and a warning when transactions are missing between two statements',
+        'Automatic categorisation with over a hundred rules for Spanish merchants that learns from your corrections, no AI',
+        'Dashboard with money flow (Sankey), zoomable net worth, category treemap, spending calendar and monthly bars',
+        'Your real inflation against the overall CPI using Spain’s official indices (ECOICOP v2)',
+        'Investments valued with daily prices and ECB reference rates, shown as candlesticks',
+        'Home page with the sample year as a 3D city: each column’s height is the money spent and the green band what was saved',
+        'One-click sample account with a year of invented but believable transactions',
+      ],
+      tecnico: [
+        'Money stored as integer cents and financial logic in small classes tested with Pest (over 160 tests)',
+        'Parser for bank amounts and dates («1.234,56-», «(45,00)», Excel serial numbers) and a fingerprint per transaction to avoid duplicates',
+        'Public data from the INE, the ECB and market prices downloaded once a day; if a source fails, the stored data is kept with its date',
+        'Charts with Apache ECharts imported piece by piece and a custom theme; categorical palette checked for colour blindness on a dark background',
+        '3D scene with Three.js loaded separately, with a flat version on phones or without WebGL',
+        'Deployed with Docker (FrankenPHP) and SQLite behind Caddy on my server, with real sign-up and email through Resend',
+      ],
+    },
+  },
+
   3: {
     video: 'videos/camaron.mp4',
     previa: 'videos/camaron-previa.mp4',
