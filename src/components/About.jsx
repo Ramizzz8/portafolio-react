@@ -124,7 +124,7 @@ export default function About() {
 
             <motion.div {...aparecer(0.5)}>
               <a
-                href="https://ramizzz8.github.io/Curriculum/"
+                href={t.about.cv_pdf}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 border border-[#e63946] text-[#e63946] rounded-lg font-bold hover:bg-[#e63946] hover:text-white transition-colors duration-300"
