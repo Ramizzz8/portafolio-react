@@ -43,7 +43,7 @@ export default function Header() {
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
         {/* Social links */}
         <nav className="flex items-center gap-3" aria-label="Redes sociales">
-          <a href="https://www.linkedin.com/in/andr%C3%A9s-ram%C3%ADrez-011936349/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-white/85 hover:text-[#e63946] transition-[color,transform] duration-300 hover:scale-110">
+          <a href="https://www.linkedin.com/in/andresramirezguerrero/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-white/85 hover:text-[#e63946] transition-[color,transform] duration-300 hover:scale-110">
             <IconoLinkedIn />
           </a>
           <a href="https://github.com/Ramizzz8" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="text-white/85 hover:text-[#e63946] transition-[color,transform] duration-300 hover:scale-110">

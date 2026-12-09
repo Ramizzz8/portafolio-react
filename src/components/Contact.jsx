@@ -9,7 +9,7 @@ import { IconoGitHub, IconoGmail, IconoLinkedIn } from './IconosRedes'
 const STATUS = { IDLE: 'idle', SENDING: 'sending', OK: 'ok', ERROR: 'error' }
 
 const contactLinks = [
-  { label: 'LinkedIn', value: 'Andrés Ramírez', href: 'https://www.linkedin.com/in/andr%C3%A9s-ram%C3%ADrez-011936349/', Icono: IconoLinkedIn },
+  { label: 'LinkedIn', value: 'Andrés Ramírez', href: 'https://www.linkedin.com/in/andresramirezguerrero/', Icono: IconoLinkedIn },
   { label: 'GitHub', value: '@Ramizzz8', href: 'https://github.com/Ramizzz8', Icono: IconoGitHub },
   { label: 'Email', value: 'ajulianrague@gmail.com', href: 'mailto:ajulianrague@gmail.com', Icono: IconoGmail },
 ]
