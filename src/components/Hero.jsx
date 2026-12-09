@@ -51,6 +51,57 @@ function Typewriter({ roles }) {
   )
 }
 
+// true cuando la fuente ya está cargada, o tras 700 ms aunque no lo esté, para no dejar el nombre oculto
+function useFuente(familia) {
+  const [lista, setLista] = useState(() => {
+    try { return document.fonts.check(`1em "${familia}"`) } catch { return true }
+  })
+  useEffect(() => {
+    if (lista) return
+    let vivo = true
+    const listo = () => vivo && setLista(true)
+    const espera = setTimeout(listo, 700)
+    document.fonts.load(`1em "${familia}"`).then(listo, listo)
+    return () => { vivo = false; clearTimeout(espera) }
+  }, [familia, lista])
+  return lista
+}
+
+// Cada letra sube desde detrás de una máscara; con "reducir movimiento" la línea solo aparece
+function NombreLinea({ texto, lista, reduce, retraso, className = '' }) {
+  if (reduce) {
+    return (
+      <motion.span
+        aria-hidden="true"
+        className={`portada-linea block ${className}`}
+        initial={{ opacity: 0 }}
+        animate={lista ? { opacity: 1 } : { opacity: 0 }}
+        transition={{ duration: 0.4, delay: retraso }}
+      >
+        {texto}
+      </motion.span>
+    )
+  }
+  return (
+    // El relleno superior deja sitio a las tildes, que sobresalen por encima de las mayúsculas
+    <span aria-hidden="true" className={`portada-linea block ${className}`}>
+      <span className="block overflow-hidden pt-[0.2em] -mt-[0.2em]">
+      {[...texto].map((letra, i) => (
+        <motion.span
+          key={i}
+          className="inline-block"
+          initial={{ y: '115%' }}
+          animate={lista ? { y: '0%' } : { y: '115%' }}
+          transition={{ duration: 0.7, delay: retraso + i * 0.045, ease: [0.22, 1, 0.36, 1] }}
+        >
+          {letra}
+        </motion.span>
+      ))}
+      </span>
+    </span>
+  )
+}
+
 export default function Hero() {
   const { t } = useLang()
 
@@ -63,6 +114,7 @@ export default function Hero() {
   // Opacidad con función: framer-motion acelera los rangos de opacidad con el scroll
   // de toda la página e ignora el offset de la sección
   const contentOpacity = useTransform(scrollYProgress, (p) => (reduce ? 1 : Math.max(0, 1 - p / 0.7)))
+  const fuenteLista = useFuente('Bebas Neue')
 
   return (
     <section ref={sectionRef} className="portada relative overflow-hidden">
@@ -98,10 +150,10 @@ export default function Hero() {
         {/* En escritorio, nombre y texto forman un bloque anclado abajo a la izquierda;
             en móvil, el nombre va arriba y el texto abajo */}
         <motion.div variants={container} initial="hidden" animate="show" className="portada-bloque">
-          <motion.h1 variants={item} className="portada-nombre font-bebas leading-[0.84] tracking-wide">
-            <span className="block">Andrés</span>
-            <span className="block text-[#e63946]">Ramírez</span>
-          </motion.h1>
+          <h1 className="portada-nombre font-bebas leading-[0.84] tracking-wide" aria-label="Andrés Ramírez">
+            <NombreLinea texto="Andrés" lista={fuenteLista} reduce={reduce} retraso={0} />
+            <NombreLinea texto="Ramírez" lista={fuenteLista} reduce={reduce} retraso={0.22} className="text-[#e63946]" />
+          </h1>
 
           <div className="portada-pie pointer-events-auto">
             <motion.div variants={item} className="text-lg h-8">

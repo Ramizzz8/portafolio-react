@@ -2,8 +2,7 @@
 
 @font-face {
   font-family: 'Bebas Neue';
-  src: url('./assets/fonts/BebasNeue-Regular.woff2') format('woff2'),
-       url('./assets/fonts/BebasNeue-Regular.otf') format('opentype');
+  src: url('/fuentes/BebasNeue-Regular.woff2') format('woff2');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -12,7 +11,7 @@
 /* IBM Plex Sans (OFL), fuente variable 400–700, subconjunto latino (incluye el español) */
 @font-face {
   font-family: 'IBM Plex Sans';
-  src: url('./assets/fonts/IBMPlexSans-latin.woff2') format('woff2');
+  src: url('/fuentes/IBMPlexSans-latin.woff2') format('woff2');
   font-weight: 400 700;
   font-style: normal;
   font-display: swap;
@@ -128,7 +127,7 @@ body {
 }
 
 /* La tilde de la Í sobresale por encima de las mayúsculas: separa un poco la segunda línea */
-.portada-nombre span + span { margin-top: 0.1em; }
+.portada-linea + .portada-linea { margin-top: 0.1em; }
 
 .portada-nombre {
   position: absolute; left: 0; right: 0; top: calc(72px + 2vh);
