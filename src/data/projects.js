@@ -3,6 +3,40 @@
 
 export const featuredProjects = [
   {
+    id: 11,
+    title: 'GEOFORA',
+    tagline: {
+      es: 'El mundo, país a país · Proyecto Intermodular',
+      en: 'The world, country by country · Final-year project',
+    },
+    description: {
+      es: 'Globo terráqueo 3D interactivo en el que cada país se tiñe según sus noticias de las últimas 24 horas. Al pulsar un país se abre su ficha: datos básicos, noticias de sus medios traducidas al español, su música, su cultura y una galería de fotos.',
+      en: 'Interactive 3D globe where each country is shaded by its news from the last 24 hours. Clicking a country opens its page: key facts, news from its own media translated into Spanish, its music, its culture and a photo gallery.',
+    },
+    technologies: ['React', 'Three.js', 'Python', 'FastAPI', 'SQLite', 'Docker'],
+    image: 'images/proyectos/geofora.webp',
+    github: 'https://github.com/Ramizzz8/geofora',
+    live: 'https://geofora.andresrami.com',
+    color: '#f59e0b',
+  },
+  {
+    id: 15,
+    title: 'Loomit',
+    tagline: {
+      es: 'Asistente de IA para la web de clínicas privadas',
+      en: 'AI assistant for private clinic websites',
+    },
+    description: {
+      es: 'Asistente de IA que una clínica añade a su web con una línea de código. Aprende de su web, sus PDF, horarios y precios, responde a los pacientes a cualquier hora solo con esa información, recoge peticiones de cita y avisa al momento. Cada clínica tiene su panel y sus datos aislados del resto.',
+      en: 'AI assistant a clinic adds to its website with one line of code. It learns from the clinic’s site, PDFs, opening hours and prices, answers patients at any hour using only that information, collects appointment requests and sends an instant alert. Each clinic has its own panel, with its data isolated from the rest.',
+    },
+    technologies: ['Python', 'FastAPI', 'PostgreSQL', 'pgvector', 'React', 'TypeScript', 'Three.js', 'Docker'],
+    image: 'images/proyectos/loomit.webp',
+    github: null,
+    live: 'https://loomit.andresrami.com',
+    color: '#c0835a',
+  },
+  {
     id: 1,
     title: 'Novacapital SAS',
     tagline: {
@@ -37,40 +71,6 @@ export const featuredProjects = [
     github: 'https://github.com/Ramizzz8/Moves-Location',
     live: 'https://moves.andresrami.com',
     color: '#3a86ff',
-  },
-  {
-    id: 11,
-    title: 'GEOFORA',
-    tagline: {
-      es: 'El mundo, país a país · Proyecto Intermodular',
-      en: 'The world, country by country · Final-year project',
-    },
-    description: {
-      es: 'Globo terráqueo 3D interactivo en el que cada país se tiñe según sus noticias de las últimas 24 horas. Al pulsar un país se abre su ficha: datos básicos, noticias de sus medios traducidas al español, su música, su cultura y una galería de fotos.',
-      en: 'Interactive 3D globe where each country is shaded by its news from the last 24 hours. Clicking a country opens its page: key facts, news from its own media translated into Spanish, its music, its culture and a photo gallery.',
-    },
-    technologies: ['React', 'Three.js', 'Python', 'FastAPI', 'SQLite', 'Docker'],
-    image: 'images/proyectos/geofora.webp',
-    github: 'https://github.com/Ramizzz8/geofora',
-    live: 'https://geofora.andresrami.com',
-    color: '#f59e0b',
-  },
-  {
-    id: 15,
-    title: 'Loomit',
-    tagline: {
-      es: 'Asistente de IA para la web de clínicas privadas',
-      en: 'AI assistant for private clinic websites',
-    },
-    description: {
-      es: 'Asistente de IA que una clínica añade a su web con una línea de código. Aprende de su web, sus PDF, horarios y precios, responde a los pacientes a cualquier hora solo con esa información, recoge peticiones de cita y avisa al momento. Cada clínica tiene su panel y sus datos aislados del resto.',
-      en: 'AI assistant a clinic adds to its website with one line of code. It learns from the clinic’s site, PDFs, opening hours and prices, answers patients at any hour using only that information, collects appointment requests and sends an instant alert. Each clinic has its own panel, with its data isolated from the rest.',
-    },
-    technologies: ['Python', 'FastAPI', 'PostgreSQL', 'pgvector', 'React', 'TypeScript', 'Three.js', 'Docker'],
-    image: 'images/proyectos/loomit.webp',
-    github: null,
-    live: 'https://loomit.andresrami.com',
-    color: '#c0835a',
   },
   {
     id: 12,
