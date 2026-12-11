@@ -56,6 +56,23 @@ export const featuredProjects = [
     color: '#f59e0b',
   },
   {
+    id: 15,
+    title: 'Loomit',
+    tagline: {
+      es: 'Asistente de IA para la web de clínicas privadas',
+      en: 'AI assistant for private clinic websites',
+    },
+    description: {
+      es: 'Asistente de IA que una clínica añade a su web con una línea de código. Aprende de su web, sus PDF, horarios y precios, responde a los pacientes a cualquier hora solo con esa información, recoge peticiones de cita y avisa al momento. Cada clínica tiene su panel y sus datos aislados del resto.',
+      en: 'AI assistant a clinic adds to its website with one line of code. It learns from the clinic’s site, PDFs, opening hours and prices, answers patients at any hour using only that information, collects appointment requests and sends an instant alert. Each clinic has its own panel, with its data isolated from the rest.',
+    },
+    technologies: ['Python', 'FastAPI', 'PostgreSQL', 'pgvector', 'React', 'TypeScript', 'Three.js', 'Docker'],
+    image: 'images/proyectos/loomit.webp',
+    github: null,
+    live: 'https://loomit.andresrami.com',
+    color: '#c0835a',
+  },
+  {
     id: 12,
     title: 'ATTENT',
     tagline: {

@@ -375,6 +375,57 @@ export const projectDetails = {
     },
   },
 
+  15: {
+    // Vídeo de presentación hecho con Remotion; el repositorio es privado
+    video: 'videos/loomit.mp4',
+    previa: 'videos/loomit-previa.mp4',
+    poster: 'images/proyectos/loomit.webp',
+    es: {
+      resumen: [
+        'Loomit es un asistente de IA para clínicas privadas. La clínica se da de alta sola, sube su web, sus PDF, horarios y precios, lo prueba y lo activa pegando una línea en su web. A partir de ahí responde a los pacientes a cualquier hora, solo con los datos de esa clínica.',
+        'Cuando alguien quiere cita, le pide sus datos y avisa a la clínica al momento. Cada clínica ve sus conversaciones, contactos y uso en su panel, y el equipo de Loomit tiene un panel de superadmin con el coste de IA de cada una.',
+      ],
+      funciones: [
+        'Widget que se añade a cualquier web con una línea de código y responde en streaming',
+        'Aprende de la web, los PDF y las preguntas frecuentes de la clínica y responde solo con esa información',
+        'Detecta cuándo alguien quiere cita, le pide sus datos con consentimiento y avisa a la clínica',
+        'Deriva las urgencias al 112 y no se deja manipular con instrucciones escondidas en los mensajes',
+        'Panel de la clínica: alta guiada, vista previa con el widget real, conversaciones, contactos exportables a CSV y uso',
+        'Panel de superadmin con coste por clínica, errores, auditoría y acceso de soporte registrado',
+      ],
+      tecnico: [
+        'API en FastAPI con respuestas por SSE; búsqueda semántica (RAG) con embeddings e5 en ONNX y PostgreSQL con pgvector',
+        'Multiclínica con el filtro por clínica en el código y, además, Row Level Security en PostgreSQL',
+        'Modelos de Mistral con servidores en la UE; las conversaciones se tratan como posibles datos de salud y se borran solas a los 90 días',
+        'Panel en React con TypeScript y landing en Three.js con escenas que avanzan con el scroll',
+        '194 tests y una evaluación con 20 preguntas de respuesta conocida (20 de 20)',
+        'Desplegado con Docker detrás de Caddy, con entornos de staging y producción separados y copias diarias cifradas',
+      ],
+    },
+    en: {
+      resumen: [
+        'Loomit is an AI assistant for private clinics. A clinic signs up on its own, uploads its website, PDFs, opening hours and prices, tests it and switches it on by pasting one line into its website. From then on it answers patients at any hour, using only that clinic’s information.',
+        'When someone wants an appointment, it asks for their details and alerts the clinic straight away. Each clinic sees its conversations, contacts and usage in its own panel, and the Loomit team has a superadmin panel with the AI cost of each one.',
+      ],
+      funciones: [
+        'Widget added to any website with one line of code, answering in streaming',
+        'Learns from the clinic’s website, PDFs and FAQs and answers using only that information',
+        'Detects when someone wants an appointment, asks for their details with consent and alerts the clinic',
+        'Directs emergencies to 112 and resists manipulation through instructions hidden in messages',
+        'Clinic panel: guided sign-up, preview with the real widget, conversations, CSV-exportable contacts and usage',
+        'Superadmin panel with cost per clinic, errors, audit log and recorded support access',
+      ],
+      tecnico: [
+        'FastAPI API streaming over SSE; semantic search (RAG) with e5 embeddings in ONNX and PostgreSQL with pgvector',
+        'Multi-tenant, with the clinic filter in the code plus Row Level Security in PostgreSQL',
+        'Mistral models on EU servers; conversations are treated as possible health data and deleted automatically after 90 days',
+        'Panel in React with TypeScript and a Three.js landing page with scenes that advance on scroll',
+        '194 tests and an evaluation with 20 questions with known answers (20 out of 20)',
+        'Deployed with Docker behind Caddy, with separate staging and production environments and encrypted daily backups',
+      ],
+    },
+  },
+
   4: {
     // Sin demo en vivo (el modelo de IA necesita más memoria de la que tiene el servidor):
     // se muestra un vídeo grabado con las tres herramientas funcionando en local
